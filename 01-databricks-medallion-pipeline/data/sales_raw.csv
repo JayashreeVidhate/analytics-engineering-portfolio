@@ -1,0 +1,7 @@
+sale_id,sale_date,product_code,region_code,quantity,unit_price
+1,2025-01-05,PRD001,de-n,120,14.50
+2,2025-01-07,PRD002,DE-S,80,22.00
+3,2025-01-12,PRD003,de-w,45,18.75
+4,2025-02-03,PRD001,DE-E,200,14.50
+5,2025-02-18,PRD002,DE-N,150,22.00
+6,2025-03-02,PRD004,de-s,60,9.80

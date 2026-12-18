@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: sales
+
+models:
+  - name: stg_sales
+    description: "Cleaned staging layer for raw sales"
+    columns:
+      - name: sale_id
+        tests: [unique, not_null]
+      - name: region_code
+        tests:
+          - accepted_values:
+              values: ['DE-N', 'DE-S', 'DE-E', 'DE-W']
+      - name: revenue
+        tests: [not_null]
+
+  - name: mart_monthly_revenue
+    description: "Monthly revenue aggregated by region and product"
+    columns:
+      - name: month
+        tests: [not_null]
+      - name: total_revenue
+        tests: [not_null]
